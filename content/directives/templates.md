@@ -98,6 +98,9 @@ $NavigList()$
             <a rel="mastodon" href="https://mas.to/@kosmoknot">
                 <img id="masto" src="/links/images/mastadon.png" />
             </a>
+            <a rel="substack" href="https://anupwrites.substack.com">
+                <img id="substack" alt="Substack" src="/links/images/substack.svg" />
+            </a>
         </div>
         <div class="footer_text">
             <p>KosmoKnot Ⓒ 2022 — BY-NC-SA 4.0</p>
@@ -183,6 +186,20 @@ showLogCount()
 <details>
 <summary>
 <ins>$$name$$</ins>
+<br>$$language$$
+<br>Released: $$released$$
+<br>Watch date: $$watchDate$$
+<br>$$rating$$/10
+</summary>
+<p>
+#
+
+# $logsSeriesItemStart(name,by,language,released,watchDate,rating)
+<li>
+<details>
+<summary>
+<ins>$$name$$</ins>
+<br>By: $$by$$
 <br>$$language$$
 <br>Released: $$released$$
 <br>Watch date: $$watchDate$$

@@ -537,6 +537,12 @@ canvas{
     margin-left: 12px;
 }
 
+#substack {
+    width: 30px;
+    margin-top: 12px;
+    margin-left: 12px;
+}
+
 #masto {
     width: 36px;
     margin-top: 12px;

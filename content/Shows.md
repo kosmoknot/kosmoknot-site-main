@@ -163,12 +163,38 @@ $logsShowsItemStart(Mirzapur,Hindi,2018,14-1-2023,8)$
 Was far better than expected but still felt like it was a tad bit more Bollywoody than necessary.
 $logsItemEnd()$
 
-$logsShowsItemStart(white lotus s-01,English,2021,06-2-2023,8)$
+$logsSeriesItemStart(White Lotus S01,Mike White,English,2021,06-02-2023,8)$
+Slow-burn resort satire that stayed sharp throughout the season.
 $logsItemEnd()$
 
-$logsShowsItemStart(Modern Family,English,2021,24-2-2023,7.5)$
+$logsSeriesItemStart(Inside Job,Shion Takeuchi,English,2021,24-03-2023,7)$
+Had a good humor and an unique identity. Maybe could have grown into something better.
 $logsItemEnd()$
+
+$logsSeriesItemStart(Modern Family,Christopher Lloyd / Steven Levitan,English,2009,24-02-2023,7.5)$
 It's a comfort binge show with an occasional innovation.
+$logsItemEnd()$
+
+$logsSeriesItemStart(Jubilee,Vikramaditya Motwane,English/Hindi,2023,16-04-2023,8)$
+There were some places I would have liked the story to be a bit tighter but the overall ambiance of the show was on point. Some typical things like narration and deus ex machina felt very unneeded but that's ok ig.
+$logsItemEnd()$
+
+$logsSeriesItemStart(The Marvelous Mrs. Maisel,Amy Sherman-Palladino,English,2017,27-05-2023,9)$
+I was very sceptical of it being good but it drew me in and introduced a lot of lovely characters. I especially liked Abe what a man.
+$logsItemEnd()$
+
+$logsSeriesItemStart(Panchayat,Deepak Kumar Mishra,Hindi,2020,10-08-2023,8)$
+A cosy village comfort watch.
+$logsItemEnd()$
+
+$logsSeriesItemStart(Justice League: The Animated Series,Bruce Timm / Paul Dini,English,2001,01-11-2023,8)$
+Got boring towards the end, still better than any other DC movies.
+$logsItemEnd()$
+
+$logsSeriesItemStart(Blue Eye Samurai,Amber Noizumi / Michael Green,English/Japanese,2023,??-??-2023,8)$
+Very stunning visuals and enthralling storytelling but ending was weak.
+$logsItemEnd()$
+
 $logsListEnd()$
 
 $Footer()$

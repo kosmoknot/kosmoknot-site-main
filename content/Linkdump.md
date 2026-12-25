@@ -98,6 +98,14 @@ $dump(25-02-2023,https://tinderforbananas.com/,Tinder for Bananas,website)$
 
 $dump(25-02-2023,<https://www.fsf.org/campaigns/fight-to-repair/?mtm_campaign=frsfall2020&mtm_source=ftrvidpage>,The FSF fights for your right to repair ,website; right to repair)$
 
+$dump(11-05-2021,https://www.reddit.com/r/india/comments/n9omiw/in_better_days_shot_on_a_canon_6d_at_the_taj/,In better days. Shot on a Canon 6D&comma; at the Taj Mahal&comma; Agra.,reddit; photo; India)$
+
+$dump(24-10-2024,https://github.com/J4NN0/wordlist-generator,wordlist-generator,github; security)$
+
+$dump(24-10-2024,https://www.hackingarticles.in/beginner-guide-john-the-ripper-part-1/,Beginners Guide for John the Ripper &lpar;Part 1&rpar;,website; security)$
+
+$dump(16-01-2025,https://www.linkedin.com/pulse/breaking-vc-rough-guide-sajith-pai-rzb7c/,Breaking into VC: The Rough Guide,article; venture capital)$
+
 </ol>
 </div>
 
