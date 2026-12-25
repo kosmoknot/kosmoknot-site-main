@@ -282,12 +282,12 @@ mouse.y = - (event.clientY / window.innerHeight)* 2 + 1;
         document.getElementById('launcher').setAttribute('onclick', "location.href='./index.html'");
       }
       else if (intersects[0].object == LogSphere) {
-        document.getElementById('launcher').innerHTML = "Logs";
-        document.getElementById('launcher').setAttribute('onclick', "location.href='./logs.html'");
+        document.getElementById('launcher').innerHTML = "Records";
+        document.getElementById('launcher').setAttribute('onclick', "location.href='./Records.html'");
       }
       else if (intersects[0].object == ArticleSphere) {
-        document.getElementById('launcher').innerHTML = "Articles";
-        document.getElementById('launcher').setAttribute('onclick', "location.href='./Articles.html'");
+        document.getElementById('launcher').innerHTML = "Essays";
+        document.getElementById('launcher').setAttribute('onclick', "location.href='./Essays.html'");
       }
       else if (intersects[0].object == ProjectSphere) {
         document.getElementById('launcher').innerHTML = "Project";
@@ -295,8 +295,8 @@ mouse.y = - (event.clientY / window.innerHeight)* 2 + 1;
       }
 
       else if (intersects[0].object == GallarySphere) {
-        document.getElementById('launcher').innerHTML = "Gallery";
-        document.getElementById('launcher').setAttribute('onclick', "location.href='./Gallary.html'");
+        document.getElementById('launcher').innerHTML = "Creative";
+        document.getElementById('launcher').setAttribute('onclick', "location.href='./Creative.html'");
       }
       else if (intersects[0].object == ResourcesSphere) {
         document.getElementById('launcher').innerHTML = "Resources";

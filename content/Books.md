@@ -77,6 +77,21 @@ A more satisfying and engaging read than I had expected it to be. The book is fa
 $logsItemEnd()$
 
 
+$logsBooksItemStart(Dark Matter,Blake Crouch,English,2016,??,9)$
+$logsItemEnd()$
+
+$logsBooksItemStart(The Tipping Point,Malcolm Gladwell,English,2000,??,7)$
+$logsItemEnd()$
+
+$logsBooksItemStart(Zero to One,Peter Thiel with Blake Masters,English,2014,??,7)$
+$logsItemEnd()$
+
+$logsBooksItemStart(10 Judgements That Changed India,Zia Mody,English,2013,??,8)$
+$logsItemEnd()$
+
+$logsBooksItemStart(Aghal Paghal,P. L. Deshpande,Marathi,1998,??,8)$
+$logsItemEnd()$
+
 $logsListEnd()$
 
 $Footer()$

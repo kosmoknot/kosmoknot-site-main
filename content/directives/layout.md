@@ -1,12 +1,11 @@
 ##index
-#Logs
 #Projects
-#Articles
-#Gallery
+#Creative
+#Records
+#Essays
 #About
-#Linkdump
 
-##Logs
+##Records
 #Books
 #Movies
 #Games
@@ -14,7 +13,7 @@
 #Food
 #Travel
 
-##Articles
+##Essays
 #Technical
 #Non Technical
 #Resources
@@ -24,13 +23,18 @@
 #Fine-tuning my misinformation detector
 #Why I stopped posting on social media
 #Euro Trip
+#The Failed Revolt of 2014
+#Why I love Frieren
+#Absurdism and Ambition
+#RTO trip and duality of inefficiency
+#Poems I Love
 
 ##Technical
 #Metamorphic Manufacturing
 #My excursion with Linux Mint
 #Download spotify playlist
 
-##Gallery
+##Creative
 #PixelArt
 #3DModels
 
@@ -41,6 +45,7 @@
 #CFRP mirror for space application
 #Ergonomic crutches
 #Quizzes
+#Linkdump
 
 ##Resources
 #vim
@@ -48,6 +53,11 @@
 
 ##About
 #Sitemap
+
+##Sitemap
+#Logs
+#Articles
+#Gallery
 
 ##Experimenting with three.js
 #flippingtile

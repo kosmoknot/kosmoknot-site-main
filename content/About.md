@@ -62,6 +62,7 @@ $hr()$
 <ul>
 <li> <b>Email</b>:         kosmoknot@protonmail.com
 <li> <b>Mastodon</b>:      @kosmoknot@mas.to
+<li> <b>Substack</b>:      <a href="https://anupwrites.substack.com">anupwrites.substack.com</a>
 </ul>
 
 $hr()$

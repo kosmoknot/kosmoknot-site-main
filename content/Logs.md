@@ -1,5 +1,11 @@
-$Header()$
-<h1>Logs</h1>
-$description(A semi-detailed account of random stuff I engaged with)$
-$ChildList(3)$
-$Footer()$
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="refresh" content="0; url=Records.html">
+<title>kosmoknot - Logs</title>
+</head>
+<body>
+<a href="Records.html">Logs is now Records</a>
+</body>
+</html>

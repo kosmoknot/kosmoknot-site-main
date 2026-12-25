@@ -1,0 +1,10 @@
+$Header()$
+$TitleDate(24-08-2021)$
+$ArticleStart()$
+
+I visited the RTO to give the driving test for my permanent license and it was a wonderful chaos. The applicants were accompanied by private driving school tutors making sure their candidates didn't screw up too badly. The police responsible for supervision were supervising 4 different tracks physically separated by hundreds of meters. It was basically a win-win-win nexus where everyone was happy. Then I received a report outlining my driving trajectory on paper and a lot of stats calculated from it. My mind was blown. So the RTO was tracking all the test tracks via cameras and distance sensors, and was using scientifically rigorous methods of evaluating all along? Wtf, seriously. Sadly, a few minutes later I realised all the people in the queue had the same report, and the surveillance software was just another rubber stamp of bureaucracy. But everyone is happy: the RTO staff, driving school and applicant nexus enjoys tremendous benefits with little to no side effects. So is this non-functional system actually the most efficient? Certainly it is for the people who control decision making; otherwise they, being rational and lazy people, would have changed it. What about the rest of us? Imagining an AI system which monitors your driving skills 24x7, gives you a score, and if you fall below a certain threshold your car doesn't work and you are forced to use a trainer's car, seems to be the most effective solution to combat unskilled drivers increasing the entropy of Indian roads. But this is certainly over-engineering.
+<br><br>
+So basically someone sat there, wrote all those rules, came up with pretty impressive parameters to judge driving performance, all that equipment was installed, and all of that is now waste. What will be the most efficient thing here, scrap licences? Saves money for the RTO but has a lot of bad side effects. Should they enforce the system? Am I encouraging an unscientific, inefficient system to save half a day? Are real problems not getting addressed because of these shortcuts? What can I do?
+
+$ArticleEnd()$
+$Footer()$
